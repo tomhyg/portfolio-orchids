@@ -88,7 +88,7 @@ export function SkillsSection() {
                 y: -6,
                 transition: { type: "spring", stiffness: 300 },
               }}
-              className="glass group cursor-default rounded-xl p-5 transition-all hover:border-forest/30 hover:shadow-[0_0_30px_rgba(6,105,36,0.1)]"
+              className="glass group cursor-default rounded-xl p-5 transition-all hover:border-forest/30 hover:shadow-[0_0_30px_rgba(209,208,225,0.1)]"
             >
               <div className="mb-3 inline-flex rounded-lg bg-forest/10 p-2.5 text-forest transition-colors group-hover:bg-forest/20">
                 <skill.icon size={22} />
