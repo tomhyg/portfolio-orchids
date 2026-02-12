@@ -22,7 +22,7 @@ export function SparklesCore({
   minSize = 0.6,
   maxSize = 1.4,
   speed = 1,
-  particleColor = "#066924",
+  particleColor = "#d1d0e1",
   particleDensity = 100,
   className,
 }: SparklesCoreProps) {
@@ -44,7 +44,7 @@ export function SparklesCore({
         onHover: { enable: true, mode: "grab" },
       },
       modes: {
-        grab: { distance: 140, links: { opacity: 0.2 } },
+        grab: { distance: 140, links: { opacity: 0.3 } },
       },
     },
     particles: {
@@ -52,7 +52,7 @@ export function SparklesCore({
       links: { enable: false },
       move: {
         enable: true,
-        speed: { min: 0.1, max: speed },
+        speed: { min: 0.2, max: speed },
         direction: "none",
         outModes: { default: "out" },
       },
@@ -61,8 +61,8 @@ export function SparklesCore({
         value: particleDensity,
       },
       opacity: {
-        value: { min: 0.1, max: 0.5 },
-        animation: { enable: true, speed: 1, startValue: "random" },
+        value: { min: 0.3, max: 0.9 },
+        animation: { enable: true, speed: 1.5, startValue: "random" },
       },
       size: {
         value: { min: minSize, max: maxSize },
