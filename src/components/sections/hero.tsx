@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { SparklesCore } from "@/components/ui/sparkles";
 import { ChevronDown } from "lucide-react";
+import Image from "next/image";
 
 const techBadges = [
   "ESP32-S3",
@@ -24,11 +25,11 @@ export function HeroSection() {
         <SparklesCore
           id="hero-sparkles"
           background="transparent"
-          minSize={0.4}
-          maxSize={1.2}
-          particleDensity={60}
-          particleColor="#066924"
-          speed={0.6}
+          minSize={0.6}
+          maxSize={2}
+          particleDensity={180}
+          particleColor="#d1d0e1"
+          speed={1.2}
           className="h-full w-full"
         />
       </div>
@@ -38,6 +39,23 @@ export function HeroSection() {
       <div className="pointer-events-none absolute bottom-1/4 right-1/4 h-96 w-96 rounded-full bg-orchid/10 blur-[120px]" />
 
       <div className="relative z-10 flex flex-col items-center text-center">
+        {/* Logo */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.5 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, type: "spring" }}
+          className="mb-6"
+        >
+          <Image
+            src="/images/logo.jpg"
+            alt="Tom HUYGHE Logo"
+            width={120}
+            height={120}
+            className="rounded-2xl"
+            priority
+          />
+        </motion.div>
+
         {/* Small intro */}
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -99,14 +117,14 @@ export function HeroSection() {
         >
           <a
             href="#projects"
-            className="group relative overflow-hidden rounded-full bg-forest px-8 py-3 text-sm font-medium text-white transition-all hover:shadow-[0_0_30px_rgba(6,105,36,0.4)]"
+            className="group relative overflow-hidden rounded-full bg-forest px-8 py-3 text-sm font-medium text-background transition-all hover:shadow-[0_0_30px_rgba(209,208,225,0.4)]"
           >
             <span className="relative z-10">View Projects</span>
             <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-forest to-orchid/50 transition-transform duration-300 group-hover:translate-x-0" />
           </a>
           <a
             href="#contact"
-            className="rounded-full border border-white/10 px-8 py-3 text-sm font-medium text-foreground backdrop-blur-sm transition-all hover:border-orchid/50 hover:text-orchid hover:shadow-[0_0_30px_rgba(255,187,224,0.2)]"
+            className="rounded-full border border-white/10 px-8 py-3 text-sm font-medium text-foreground backdrop-blur-sm transition-all hover:border-orchid/50 hover:text-orchid hover:shadow-[0_0_30px_rgba(86,97,41,0.2)]"
           >
             Contact Me
           </a>
