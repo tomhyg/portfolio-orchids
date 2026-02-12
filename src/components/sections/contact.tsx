@@ -9,7 +9,6 @@ import {
   Github,
   Linkedin,
   Send,
-  Briefcase,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -35,10 +34,10 @@ export function ContactSection() {
           id="contact-sparkles"
           background="transparent"
           minSize={0.3}
-          maxSize={0.8}
-          particleDensity={30}
-          particleColor="#ffbbe0"
-          speed={0.3}
+          maxSize={1.2}
+          particleDensity={80}
+          particleColor="#566129"
+          speed={0.5}
           className="h-full w-full"
         />
       </div>
@@ -92,7 +91,7 @@ export function ContactSection() {
               {[
                 {
                   icon: MapPin,
-                  label: "Bruay-la-Buissiere, France",
+                  label: "Paris, France",
                 },
                 {
                   icon: Github,
@@ -130,22 +129,6 @@ export function ContactSection() {
                   )}
                 </div>
               ))}
-            </div>
-
-            {/* Freelance info */}
-            <div className="glass rounded-xl p-4">
-              <div className="mb-2 flex items-center gap-2">
-                <Briefcase size={16} className="text-orchid" />
-                <span className="text-sm font-medium text-orchid">
-                  Freelance
-                </span>
-              </div>
-              <p className="font-mono text-xs text-muted-text">
-                Micro-entreprise SIRET: 99486587100010
-              </p>
-              <p className="font-mono text-xs text-muted-text">
-                Rate: 350&euro;/day
-              </p>
             </div>
           </motion.div>
 
@@ -205,7 +188,7 @@ export function ContactSection() {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="group flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-forest to-forest/80 px-6 py-3 text-sm font-medium text-white transition-all hover:shadow-[0_0_30px_rgba(6,105,36,0.3)]"
+                className="group flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-forest to-forest/80 px-6 py-3 text-sm font-medium text-background transition-all hover:shadow-[0_0_30px_rgba(209,208,225,0.3)]"
               >
                 Send Message
                 <Send
