@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Sun, Moon } from "lucide-react";
 import { useTheme } from "next-themes";
+import Image from "next/image";
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -41,9 +42,18 @@ export function Navbar() {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="#" className="text-xl font-bold tracking-tight">
-            <span className="text-forest">T</span>
-            <span className="text-foreground">H</span>
+          <a href="#" className="flex items-center gap-2">
+            <Image
+              src="/images/logo.jpg"
+              alt="TH Logo"
+              width={36}
+              height={36}
+              className="rounded-md"
+            />
+            <span className="text-xl font-bold tracking-tight">
+              <span className="text-forest">T</span>
+              <span className="text-foreground">H</span>
+            </span>
           </a>
 
           {/* Desktop nav */}
