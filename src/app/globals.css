@@ -8,8 +8,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
   --font-mono: var(--font-jetbrains);
-  --color-forest: #066924;
-  --color-orchid: #ffbbe0;
+  --color-forest: #d1d0e1;
+  --color-orchid: #566129;
   --color-card-bg: #1A1A1A;
   --color-muted-text: #A1A1AA;
   --color-sidebar-ring: var(--sidebar-ring);
@@ -55,18 +55,18 @@
   --card-foreground: #0A0A0A;
   --popover: #ffffff;
   --popover-foreground: #0A0A0A;
-  --primary: #066924;
-  --primary-foreground: #ffffff;
+  --primary: #d1d0e1;
+  --primary-foreground: #0A0A0A;
   --secondary: #f4f4f5;
   --secondary-foreground: #0A0A0A;
   --muted: #f4f4f5;
   --muted-foreground: #71717a;
-  --accent: #ffbbe0;
-  --accent-foreground: #0A0A0A;
+  --accent: #566129;
+  --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --border: #e4e4e7;
   --input: #e4e4e7;
-  --ring: #066924;
+  --ring: #d1d0e1;
 }
 
 .dark {
@@ -76,18 +76,18 @@
   --card-foreground: #ffffff;
   --popover: #1A1A1A;
   --popover-foreground: #ffffff;
-  --primary: #066924;
-  --primary-foreground: #ffffff;
+  --primary: #d1d0e1;
+  --primary-foreground: #0A0A0A;
   --secondary: #1A1A1A;
   --secondary-foreground: #ffffff;
   --muted: #1A1A1A;
   --muted-foreground: #A1A1AA;
-  --accent: #ffbbe0;
-  --accent-foreground: #0A0A0A;
+  --accent: #566129;
+  --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --border: rgba(255, 255, 255, 0.1);
   --input: rgba(255, 255, 255, 0.15);
-  --ring: #066924;
+  --ring: #d1d0e1;
 }
 
 @layer base {
@@ -115,11 +115,11 @@ body {
   background: #0A0A0A;
 }
 ::-webkit-scrollbar-thumb {
-  background: #066924;
+  background: #d1d0e1;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #0a8f35;
+  background: #b8b7cc;
 }
 
 /* Glass morphism utility */
@@ -131,16 +131,16 @@ body {
 
 /* Glow effects */
 .glow-green {
-  box-shadow: 0 0 20px rgba(6, 105, 36, 0.3), 0 0 60px rgba(6, 105, 36, 0.1);
+  box-shadow: 0 0 20px rgba(209, 208, 225, 0.3), 0 0 60px rgba(209, 208, 225, 0.1);
 }
 
 .glow-orchid {
-  box-shadow: 0 0 20px rgba(255, 187, 224, 0.3), 0 0 60px rgba(255, 187, 224, 0.1);
+  box-shadow: 0 0 20px rgba(86, 97, 41, 0.3), 0 0 60px rgba(86, 97, 41, 0.1);
 }
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, #066924, #ffbbe0);
+  background: linear-gradient(135deg, #d1d0e1, #566129);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
